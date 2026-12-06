@@ -272,109 +272,6 @@
         .panel.usual ul li::before { color: #ff7a5c; }
       }
 
-      /* ---------- What a website used to cost ---------- */
-      .facts {
-        margin-top: 30px;
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 18px;
-      }
-      @media (min-width: 760px) {
-        .facts { grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
-      }
-      .fact {
-        background: var(--card);
-        border: 2px solid var(--line);
-        border-radius: 20px;
-        padding: 28px 24px 26px;
-      }
-      .fact .year {
-        font-family: "Archivo Narrow", "Archivo", sans-serif;
-        font-size: 15px;
-        font-weight: 700;
-        letter-spacing: 0.28em;
-        text-transform: uppercase;
-        color: var(--cobalt);
-      }
-      .fact .amount {
-        margin-top: 10px;
-        font-size: clamp(34px, 8vw, 52px);
-        font-weight: 900;
-        line-height: 1.05;
-        letter-spacing: -0.01em;
-      }
-      .fact p {
-        margin: 12px auto 0;
-        max-width: 420px;
-        font-size: clamp(16px, 4vw, 18px);
-        font-weight: 600;
-        color: var(--muted);
-        line-height: 1.45;
-      }
-      .fact.now {
-        background: var(--cobalt);
-        border-color: var(--cobalt);
-        box-shadow: var(--shadow);
-        color: #fff;
-      }
-      .fact.now .year { color: var(--gold); }
-      .fact.now p { color: #dbe6ff; }
-      .fact.now ul {
-        list-style: none;
-        margin: 22px 0 4px;
-        padding: 22px 0 0;
-        border-top: 2px solid rgba(255, 255, 255, 0.28);
-        display: grid;
-        gap: 14px;
-        font-size: clamp(16px, 4vw, 18px);
-        font-weight: 600;
-        line-height: 1.4;
-        color: #dbe6ff;
-      }
-      .fact.now ul li::before {
-        content: "✓  ";
-        color: var(--gold);
-        font-weight: 900;
-      }
-      .fact.now .hours-big {
-        margin-top: 6px;
-        font-size: clamp(52px, 12vw, 84px);
-        font-weight: 900;
-        line-height: 0.95;
-        letter-spacing: -0.02em;
-        color: var(--gold);
-        text-transform: uppercase;
-      }
-      .fact .took {
-        display: inline-block;
-        margin-top: 10px;
-        font-weight: 900;
-        font-size: clamp(15px, 3.8vw, 17px);
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-        color: #c2402a;
-      }
-      @media (prefers-color-scheme: dark) {
-        .fact .took { color: #ff7a5c; }
-      }
-      .facts-punch {
-        margin: 26px auto 0;
-        max-width: 760px;
-        font-size: clamp(26px, 6.4vw, 40px);
-        font-weight: 900;
-        line-height: 1.12;
-      }
-      .facts-punch em { font-style: normal; color: var(--cobalt); }
-      .facts-punch s { text-decoration-thickness: 4px; text-decoration-color: #c2402a; }
-      .sources {
-        margin: 20px auto 0;
-        max-width: 620px;
-        font-size: 14.5px;
-        font-weight: 600;
-        color: var(--muted);
-        line-height: 1.5;
-      }
-
       /* ---------- See the work ---------- */
       .work-btn {
         display: inline-block;
@@ -392,75 +289,206 @@
       .work-btn:active { transform: scale(0.98); }
       .work-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
-      /* ---------- How you start ---------- */
-      .ways {
+      /* ---------- The gaps ---------- */
+      .gaps {
         margin-top: 30px;
         display: grid;
         grid-template-columns: 1fr;
         gap: 18px;
+        text-align: left;
       }
       @media (min-width: 760px) {
-        .ways { grid-template-columns: 1fr 1fr; gap: 22px; }
+        .gaps { grid-template-columns: 1fr 1fr; gap: 22px; }
       }
-      .way {
+      .gap {
         background: var(--card);
         border: 2px solid var(--line);
         border-radius: 20px;
-        padding: 30px 24px 26px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
+        padding: 26px 24px 24px;
       }
-      .way.hot { border-color: var(--cobalt); box-shadow: var(--shadow); }
-      .way .card-tag {
+      .gap h3 {
+        margin: 0 0 8px;
+        font-size: clamp(20px, 5vw, 24px);
+        font-weight: 900;
+        line-height: 1.15;
+      }
+      .gap p {
+        margin: 0;
+        font-size: clamp(16px, 4vw, 18px);
+        font-weight: 600;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+
+      /* ---------- The one offer ---------- */
+      .offer {
+        margin: 30px auto 0;
+        max-width: 680px;
+        background: var(--cobalt);
+        color: #fff;
+        border-radius: 20px;
+        padding: 36px 26px 32px;
+        box-shadow: var(--shadow);
+      }
+      .offer .card-tag {
         font-family: "Archivo Narrow", "Archivo", sans-serif;
         font-size: 14px;
         font-weight: 700;
         letter-spacing: 0.26em;
         text-transform: uppercase;
-        color: var(--cobalt);
+        color: #bcd0ff;
         margin-bottom: 12px;
       }
-      .way .price {
-        font-size: clamp(27px, 6.4vw, 36px);
+      .offer .price {
+        font-size: clamp(30px, 7vw, 42px);
         font-weight: 900;
-        line-height: 1.12;
+        line-height: 1.1;
       }
-      .way .price em { font-style: normal; color: var(--cobalt); }
-      .way ul {
+      .offer .price em { font-style: normal; color: var(--gold); }
+      .offer ul {
         list-style: none;
-        margin: 18px 0 22px;
+        margin: 22px auto 6px;
         padding: 0;
         display: grid;
-        gap: 11px;
-        font-size: clamp(16px, 4vw, 18px);
+        gap: 12px;
+        max-width: 520px;
+        font-size: clamp(16px, 4vw, 18.5px);
         font-weight: 600;
-        color: var(--muted);
-        line-height: 1.42;
+        line-height: 1.45;
+        color: #dbe6ff;
       }
-      .way ul li::before { content: "✓  "; color: var(--cobalt); font-weight: 900; }
-      .way ul li.bonus-head { font-weight: 900; color: var(--ink); margin-top: 6px; }
-      .way ul li.bonus-head::before { content: ""; }
-      .way-total {
-        margin: 0 0 20px;
-        font-size: clamp(16px, 4vw, 18px);
-        font-weight: 800;
-        color: var(--ink);
-        line-height: 1.4;
-      }
-      .way-notes {
-        margin: 0 0 22px;
+      .offer ul li::before { content: "✓  "; color: var(--gold); font-weight: 900; }
+      .offer-notes {
+        margin: 20px auto 0;
+        max-width: 520px;
         display: grid;
         gap: 10px;
         font-size: clamp(15.5px, 3.9vw, 17px);
         font-weight: 600;
+        color: #dbe6ff;
+        line-height: 1.45;
+      }
+      .offer-notes p { margin: 0; }
+      .offer-notes .split { color: #fff; font-weight: 800; }
+      .offer button {
+        margin-top: 24px;
+        font: inherit;
+        font-weight: 900;
+        font-size: 18px;
+        border: 0;
+        border-radius: 999px;
+        padding: 15px 30px;
+        min-height: 56px;
+        cursor: pointer;
+        background: var(--gold);
+        color: #0a1230;
+        width: 100%;
+        max-width: 340px;
+      }
+      .offer button:active { transform: scale(0.98); }
+      .offer button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+      /* ---------- Social media add-on ---------- */
+      .addon {
+        margin: 22px auto 0;
+        max-width: 680px;
+        background: var(--card);
+        border: 2px dashed var(--cobalt);
+        border-radius: 20px;
+        padding: 24px 24px 22px;
+      }
+      .addon h3 {
+        margin: 0 0 6px;
+        font-size: clamp(20px, 5vw, 24px);
+        font-weight: 900;
+      }
+      .addon p {
+        margin: 0 auto;
+        max-width: 520px;
+        font-size: clamp(16px, 4vw, 18px);
+        font-weight: 600;
         color: var(--muted);
         line-height: 1.45;
       }
-      .way-notes p { margin: 0; }
-      .way-notes .save { color: var(--ink); font-weight: 800; }
-      .way button {
-        margin-top: auto;
+
+      /* ---------- Can't afford that ---------- */
+      .afford-btn {
+        margin-top: 30px;
+        font: inherit;
+        font-weight: 700;
+        font-size: 16px;
+        background: none;
+        border: 0;
+        color: var(--muted);
+        cursor: pointer;
+        padding: 12px 16px;
+        min-height: 48px;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .afford-btn:focus-visible { outline: 3px solid var(--cobalt-bright); outline-offset: 2px; }
+      .afford {
+        display: none;
+        margin: 10px auto 0;
+        max-width: 680px;
+        background: var(--card);
+        border: 2px solid var(--line);
+        border-radius: 20px;
+        padding: 32px 24px 30px;
+      }
+      .afford.open { display: block; }
+      .afford h3 {
+        margin: 0 auto 6px;
+        font-size: clamp(24px, 6vw, 32px);
+        font-weight: 900;
+        line-height: 1.12;
+      }
+      .afford .story {
+        margin: 22px auto 0;
+        max-width: 520px;
+      }
+      .afford .story .amount {
+        font-size: clamp(32px, 7.6vw, 46px);
+        font-weight: 900;
+        line-height: 1.05;
+        color: var(--cobalt);
+      }
+      .afford .story p {
+        margin: 8px auto 0;
+        font-size: clamp(16px, 4vw, 18px);
+        font-weight: 600;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+      .afford .imagine {
+        margin: 28px auto 0;
+        max-width: 560px;
+        font-size: clamp(17px, 4.4vw, 20px);
+        font-weight: 600;
+        line-height: 1.55;
+        color: var(--ink);
+      }
+      .afford .smaller {
+        margin: 30px auto 0;
+        padding-top: 26px;
+        border-top: 2px solid var(--line);
+        max-width: 520px;
+      }
+      .afford .smaller .s-price {
+        font-size: clamp(24px, 6vw, 30px);
+        font-weight: 900;
+        line-height: 1.15;
+      }
+      .afford .smaller .s-price em { font-style: normal; color: var(--cobalt); }
+      .afford .smaller p {
+        margin: 10px auto 0;
+        font-size: clamp(16px, 4vw, 18px);
+        font-weight: 600;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+      .afford .smaller button {
+        margin-top: 20px;
         font: inherit;
         font-weight: 800;
         font-size: 17px;
@@ -472,27 +500,10 @@
         background: var(--cobalt);
         color: #fff;
         width: 100%;
-        max-width: 320px;
+        max-width: 340px;
       }
-      .way button:active { transform: scale(0.98); }
-      .speedline {
-        margin: 30px auto 0;
-        font-size: clamp(44px, 11vw, 76px);
-        font-weight: 900;
-        line-height: 0.98;
-        letter-spacing: -0.02em;
-        color: var(--cobalt);
-        text-transform: uppercase;
-      }
-      .speedline small {
-        display: block;
-        margin-top: 10px;
-        font-size: clamp(17px, 4.4vw, 21px);
-        font-weight: 700;
-        letter-spacing: 0;
-        text-transform: none;
-        color: var(--muted);
-      }
+      .afford .smaller button:active { transform: scale(0.98); }
+      .afford .smaller button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
       .promise {
         margin-top: 26px;
         background: var(--cobalt-deep);
@@ -785,6 +796,29 @@
         <p class="hero-sub">Your website does not have to wait. <strong>Fast, good, and affordable.</strong> They say pick two. With me, you get all three.</p>
       </div>
 
+      <section aria-label="What owners really want">
+        <h2 class="sec-title">Start with what owners really want.</h2>
+        <p class="sec-sub">Not a website for its own sake. These are the gaps that quietly cost you customers every week, and every one of them gets closed.</p>
+        <div class="gaps">
+          <div class="gap">
+            <h3>Found on Google</h3>
+            <p>Your Google listing set up right and kept right: your real phone number, your real hours, your real address, so the customer searching right now finds you first, not the place down the road.</p>
+          </div>
+          <div class="gap">
+            <h3>Reviews up front</h3>
+            <p>Your best reviews where people actually look, on Google and right on your site. Good word travels, but only if a new customer can see it before they decide.</p>
+          </div>
+          <div class="gap">
+            <h3>Calls, orders, bookings</h3>
+            <p>A site that does a job. One tap to call you, a clear way to order, a simple way to book. No hunting around, no guessing, no customer lost to a confusing page.</p>
+          </div>
+          <div class="gap">
+            <h3>Proof it is working</h3>
+            <p>Reports we look at together, week to week or every two weeks: where your business was, where it is now, and what we do next to increase it. You always know what your site is doing for you.</p>
+          </div>
+        </div>
+      </section>
+
       <section aria-label="The comparison">
         <div class="versus">
           <div class="panel usual">
@@ -811,79 +845,67 @@
         </div>
       </section>
 
-      <section aria-label="What a website used to cost">
-        <h2 class="sec-title">What a website used to cost and how long it used to take</h2>
-        <p class="sec-sub">The price came down. The wait is what changed everything.</p>
-        <div class="facts">
-          <div class="fact">
-            <div class="year">1996</div>
-            <div class="amount">$10,000 to $50,000</div>
-            <p>The average business website. Built by hand, line by line, by a team of programmers.</p>
-            <span class="took">Took months</span>
-          </div>
-          <div class="fact">
-            <div class="year">1999</div>
-            <div class="amount">About $37,000</div>
-            <p>What the average business budgeted for its website.</p>
-            <span class="took">Took months</span>
-          </div>
-          <div class="fact">
-            <div class="year">2026</div>
-            <div class="amount">$3,000 to $8,000</div>
-            <p>What a small business website built for you runs today.</p>
-            <span class="took">Three to eight weeks</span>
-          </div>
-        </div>
-        <p class="facts-punch">It used to be a big bill and a long wait. <em>Here, it means tomorrow.</em></p>
-        <p class="sources">1996: Internet World. 1999: ActivMedia Research. 2026: published US pricing guides, checked December 2026.</p>
-      </section>
-
       <section aria-label="See the work">
         <h2 class="sec-title">Want to see the work?</h2>
         <p class="sec-sub">Here are websites already live for businesses like yours. Tap through them and picture yours next to them.</p>
         <a class="work-btn" href="https://5secondhook.com/work" target="_blank" rel="noopener noreferrer">See the work</a>
       </section>
 
-      <section aria-label="Picture a customer finding your business">
-        <h2 class="sec-title">Picture a customer finding your business.</h2>
-        <p class="sec-sub">Your next customer is searching right now. Make sure they find you.</p>
-        <div class="ways">
-          <div class="way hot">
-            <div class="card-tag">Start monthly</div>
-            <div class="price"><em>$500</em> to build, then <em>$49</em> a month</div>
-            <ul>
-              <li>Built for you. Live in 24 hours.</li>
-              <li>Your domain in your name.</li>
-              <li>Your logo placed and checked.</li>
-              <li>Chad runs it, so you never go inside your site.</li>
-              <li>Little upgrades over time, so your site stays current.</li>
-              <li>Hosting and care covered by your $49 a month.</li>
-            </ul>
-            <p class="way-total">First year total: $1,088</p>
-            <button type="button" data-way="way500">Pick this one</button>
+      <section aria-label="The offer">
+        <h2 class="sec-title">One price. Your first year, all in.</h2>
+        <p class="sec-sub">No tiers to decode, no add-on math. One number covers the build, the care, and the proof it is working.</p>
+        <div class="offer">
+          <div class="card-tag">First year, all in</div>
+          <div class="price"><em>$1,000</em> covers your first year</div>
+          <ul>
+            <li>Your website, built for you and live in 24 hours.</li>
+            <li>Your domain in your name.</li>
+            <li>Your logo redone and rebranded, built around your business. It is always part of the deal, never an extra.</li>
+            <li>Maintenance handled all year. Chad runs it, so you never go inside your site, and little upgrades keep it current.</li>
+            <li>Your Google listing set up right, with your reviews up front where customers see them.</li>
+            <li>Reports on a schedule we set together, week to week or every two weeks: where your business was, where it is now, and how we increase it from there.</li>
+            <li>One short commercial for your business. Five to ten seconds that make somebody stop and look at your best product.</li>
+          </ul>
+          <div class="offer-notes">
+            <p class="split">Split it in two if that is easier: $500 to start, $500 when your site goes live.</p>
+            <p>After year one: $49 a month, or $500 for the year. Stop at the end of the year if you want.</p>
           </div>
-          <div class="way">
-            <div class="card-tag">First year covered</div>
-            <div class="price"><em>$1,000</em> covers your first year</div>
-            <ul>
-              <li>Everything in Start monthly.</li>
-              <li class="bonus-head">Pay the first year in full and you also get:</li>
-              <li>One short commercial for your business. Five to ten seconds that make somebody stop and look at your best product.</li>
-              <li>A logo built around your business and your brand.</li>
-              <li>Your Google listing set up right, so customers searching find you with the right phone number and hours.</li>
-            </ul>
-            <div class="way-notes">
-              <p class="save">You save $88 against the monthly way.</p>
-              <p>One payment, or split it in two: $500 to start, $500 when your site goes live.</p>
-              <p>After year one: $49 a month, or $500 for the year. Stop at the end of the year if you want.</p>
-            </div>
-            <button type="button" data-way="way1000">Pick this one</button>
-          </div>
+          <button type="button" data-way="way1000">Start with the $1,000 year</button>
         </div>
+
+        <div class="addon">
+          <h3>Want your social media run too?</h3>
+          <p>That is the add-on. Your posts handled, your pages kept alive, while you run your business. Tell Chad you want it when you sign up and he will price it with your build.</p>
+        </div>
+
         <div class="promise">
           <h3>My Promise To You</h3>
           <p>Your site goes live within 24 hours of your first payment, or your first month is free.</p>
           <p class="promise-line">You will never have to call me weeks from now and ask where your website is.</p>
+        </div>
+
+        <button type="button" class="afford-btn" id="affordBtn" aria-expanded="false" aria-controls="affordSection">I can't afford that</button>
+
+        <div class="afford" id="affordSection">
+          <h3>Before you decide, look at what websites used to cost.</h3>
+          <div class="story">
+            <div class="amount">$30,000</div>
+            <p>One business paid an agency that much and waited 10 months for a site that did not even match their brand.</p>
+          </div>
+          <div class="story">
+            <div class="amount">20,000 pounds</div>
+            <p>Another owner paid a developer that much. The developer went under before the site was finished.</p>
+          </div>
+          <div class="story">
+            <div class="amount">$24,000 a year</div>
+            <p>That is what one person in house costs to run it.</p>
+          </div>
+          <p class="imagine">Can you imagine, in this day and age, waiting six weeks for a website? In six weeks your site could already be taking your orders, taking your calls, and getting found on Google. Six weeks from now you could be looking at real customers instead of still waiting on a build.</p>
+          <div class="smaller">
+            <div class="s-price">Still tight? Start smaller: <em>$500</em> to build, then <em>$49</em> a month.</div>
+            <p>Same 24 hour build, same hands running it. Your domain in your name, your logo placed and checked, hosting and care covered by your $49 a month. The logo rebrand and the report schedule come with the $1,000 year whenever you are ready for them.</p>
+            <button type="button" data-way="way500">Start with $500 + $49 a month</button>
+          </div>
         </div>
       </section>
 
@@ -940,8 +962,8 @@
           <div class="field">
             <span class="flabel" id="wayLabel">Pick how you start</span>
             <div class="radios" role="radiogroup" aria-labelledby="wayLabel">
-              <label><input type="radio" name="How You Start" id="way500" value="$500 to build, then $49 a month" required /> <span><span class="rprice">$500</span> to build, then <span class="rprice">$49</span> a month</span></label>
-              <label><input type="radio" name="How You Start" id="way1000" value="$1,000 covers my first year" /> <span><span class="rprice">$1,000</span> covers my first year</span></label>
+              <label><input type="radio" name="How You Start" id="way1000" value="$1,000 covers my first year" required /> <span><span class="rprice">$1,000</span> covers my first year</span></label>
+              <label id="affordRadio" style="display:none"><input type="radio" name="How You Start" id="way500" value="$500 to build, then $49 a month" /> <span><span class="rprice">$500</span> to build, then <span class="rprice">$49</span> a month</span></label>
             </div>
           </div>
 
@@ -1035,6 +1057,19 @@
               fileInput.files = dt.files;
             } catch (err) { /* file stays unset; name shown below */ }
             showFile(files[0]);
+          }
+        });
+
+        // "I can't afford that": reveal the hidden section and the smaller start in the form
+        var affordBtn = document.getElementById('affordBtn');
+        var affordSection = document.getElementById('affordSection');
+        var affordRadio = document.getElementById('affordRadio');
+        affordBtn.addEventListener('click', function () {
+          var open = affordSection.classList.toggle('open');
+          affordBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          if (open) {
+            affordRadio.style.display = '';
+            affordSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
           }
         });
 
