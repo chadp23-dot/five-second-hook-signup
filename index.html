@@ -93,6 +93,22 @@
       }
       .brand-contact a:hover { text-decoration: underline; }
 
+      /* ---------- Price going up bar ---------- */
+      .price-bar {
+        background: var(--ink);
+        color: #fff;
+        padding: 13px var(--tab-safe) 12px;
+        font-weight: 800;
+        font-size: clamp(14.5px, 3.8vw, 17.5px);
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        line-height: 1.35;
+      }
+      .price-bar strong { color: var(--gold); font-weight: 900; white-space: nowrap; }
+      @media (prefers-color-scheme: dark) {
+        .price-bar { background: #000; }
+      }
+
       /* ---------- Headline ---------- */
       .hero { padding: 52px 0 8px; }
       .hero h1 {
@@ -784,8 +800,10 @@
     </style>
   </head>
   <body>
+    <div class="price-bar">This price is going up. Right now it is <strong>$1,000</strong> for your first year. Catch it now.</div>
+
     <div class="stick-bar" id="top">
-      <span class="stick-then"><s>It used to take months.</s></span>
+      <span class="stick-then"><s>It used to take six months.</s></span>
       <span class="stick-now">Now it takes</span>
     </div>
 
@@ -793,65 +811,10 @@
       <div class="hero">
         <h1 class="hero-hours"><span class="num">24</span><span class="word">Hours</span></h1>
         <p class="hero-live">Not next week. Not when somebody gets around to it. <em>Your website, live.</em></p>
-        <p class="hero-sub">Your website does not have to wait. <strong>Fast, good, and affordable.</strong> They say pick two. With me, you get all three.</p>
+        <p class="hero-sub">Websites used to take six months. Now the same day we talk about it, your business is up and running: a full website for <strong>$1,000</strong>, live within 24 hours. That kind of speed used to be unheard of. Now it is simply how this works.</p>
       </div>
 
-      <section aria-label="What owners really want">
-        <h2 class="sec-title">Start with what owners really want.</h2>
-        <p class="sec-sub">Not a website for its own sake. These are the gaps that quietly cost you customers every week, and every one of them gets closed.</p>
-        <div class="gaps">
-          <div class="gap">
-            <h3>Found on Google</h3>
-            <p>Your Google listing set up right and kept right: your real phone number, your real hours, your real address, so the customer searching right now finds you first, not the place down the road.</p>
-          </div>
-          <div class="gap">
-            <h3>Reviews up front</h3>
-            <p>Your best reviews where people actually look, on Google and right on your site. Good word travels, but only if a new customer can see it before they decide.</p>
-          </div>
-          <div class="gap">
-            <h3>Calls, orders, bookings</h3>
-            <p>A site that does a job. One tap to call you, a clear way to order, a simple way to book. No hunting around, no guessing, no customer lost to a confusing page.</p>
-          </div>
-          <div class="gap">
-            <h3>Proof it is working</h3>
-            <p>Reports we look at together, week to week or every two weeks: where your business was, where it is now, and what we do next to increase it. You always know what your site is doing for you.</p>
-          </div>
-        </div>
-      </section>
-
-      <section aria-label="The comparison">
-        <div class="versus">
-          <div class="panel usual">
-            <h3>How It Usually Goes</h3>
-            <div class="trio"><span>Fast</span><span class="plus">+</span><span>Good</span><span class="plus">+</span><span>Cheap</span></div>
-            <p class="pick">They say pick two.</p>
-            <ul>
-              <li>Fast and good is not cheap</li>
-              <li>Good and cheap is not fast</li>
-              <li>Fast and cheap is not good</li>
-            </ul>
-          </div>
-          <div class="panel mine">
-            <h3>With Five Second Hook</h3>
-            <div class="trio"><span>Fast</span><span class="plus">+</span><span>Good</span><span class="plus">+</span><span>Affordable</span></div>
-            <p class="pick">You get all three.</p>
-            <ul>
-              <li>Live in a day, not months</li>
-              <li>Your domain in your name</li>
-              <li>Your logo placed and checked</li>
-              <li>Chad runs it, so you never go inside your site</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section aria-label="See the work">
-        <h2 class="sec-title">Want to see the work?</h2>
-        <p class="sec-sub">Here are websites already live for businesses like yours. Tap through them and picture yours next to them.</p>
-        <a class="work-btn" href="https://5secondhook.com/work" target="_blank" rel="noopener noreferrer">See the work</a>
-      </section>
-
-      <section aria-label="The offer">
+<section aria-label="The offer">
         <h2 class="sec-title">One price. Your first year, all in.</h2>
         <p class="sec-sub">No tiers to decode, no add-on math. One number covers the build, the care, and the proof it is working.</p>
         <div class="offer">
@@ -862,11 +825,13 @@
             <li>Your domain in your name.</li>
             <li>Your logo redone and rebranded, built around your business. It is always part of the deal, never an extra.</li>
             <li>Maintenance handled all year. Chad runs it, so you never go inside your site, and little upgrades keep it current.</li>
+            <li>Updates included all year. Inside your first year, you pay nothing extra for updates, ever.</li>
             <li>Your Google listing set up right, with your reviews up front where customers see them.</li>
             <li>Reports on a schedule we set together, week to week or every two weeks: where your business was, where it is now, and how we increase it from there.</li>
             <li>One short commercial for your business. Five to ten seconds that make somebody stop and look at your best product.</li>
           </ul>
           <div class="offer-notes">
+            <p class="split">You are locked in at $1,000 for one full year. Updates are included, and you pay nothing extra for updates inside that year.</p>
             <p class="split">Split it in two if that is easier: $500 to start, $500 when your site goes live.</p>
             <p>After year one: $49 a month, or $500 for the year. Stop at the end of the year if you want.</p>
           </div>
@@ -905,6 +870,61 @@
             <div class="s-price">Still tight? Start smaller: <em>$500</em> to build, then <em>$49</em> a month.</div>
             <p>Same 24 hour build, same hands running it. Your domain in your name, your logo placed and checked, hosting and care covered by your $49 a month. The logo rebrand and the report schedule come with the $1,000 year whenever you are ready for them.</p>
             <button type="button" data-way="way500">Start with $500 + $49 a month</button>
+          </div>
+        </div>
+      </section>
+
+<section aria-label="See the work">
+        <h2 class="sec-title">Want to see the work?</h2>
+        <p class="sec-sub">Here are websites already live for businesses like yours. Tap through them and picture yours next to them.</p>
+        <a class="work-btn" href="https://5secondhook.com/work" target="_blank" rel="noopener noreferrer">See the work</a>
+      </section>
+
+<section aria-label="What owners really want">
+        <h2 class="sec-title">Start with what owners really want.</h2>
+        <p class="sec-sub">Not a website for its own sake. These are the gaps that quietly cost you customers every week, and every one of them gets closed.</p>
+        <div class="gaps">
+          <div class="gap">
+            <h3>Found on Google</h3>
+            <p>Your Google listing set up right and kept right: your real phone number, your real hours, your real address, so the customer searching right now finds you first, not the place down the road.</p>
+          </div>
+          <div class="gap">
+            <h3>Reviews up front</h3>
+            <p>Your best reviews where people actually look, on Google and right on your site. Good word travels, but only if a new customer can see it before they decide.</p>
+          </div>
+          <div class="gap">
+            <h3>Calls, orders, bookings</h3>
+            <p>A site that does a job. One tap to call you, a clear way to order, a simple way to book. No hunting around, no guessing, no customer lost to a confusing page.</p>
+          </div>
+          <div class="gap">
+            <h3>Proof it is working</h3>
+            <p>Reports we look at together, week to week or every two weeks: where your business was, where it is now, and what we do next to increase it. You always know what your site is doing for you.</p>
+          </div>
+        </div>
+      </section>
+
+<section aria-label="The comparison">
+        <div class="versus">
+          <div class="panel usual">
+            <h3>How It Usually Goes</h3>
+            <div class="trio"><span>Fast</span><span class="plus">+</span><span>Good</span><span class="plus">+</span><span>Cheap</span></div>
+            <p class="pick">They say pick two.</p>
+            <ul>
+              <li>Fast and good is not cheap</li>
+              <li>Good and cheap is not fast</li>
+              <li>Fast and cheap is not good</li>
+            </ul>
+          </div>
+          <div class="panel mine">
+            <h3>With Five Second Hook</h3>
+            <div class="trio"><span>Fast</span><span class="plus">+</span><span>Good</span><span class="plus">+</span><span>Affordable</span></div>
+            <p class="pick">You get all three.</p>
+            <ul>
+              <li>Live in a day, not months</li>
+              <li>Your domain in your name</li>
+              <li>Your logo placed and checked</li>
+              <li>Chad runs it, so you never go inside your site</li>
+            </ul>
           </div>
         </div>
       </section>
