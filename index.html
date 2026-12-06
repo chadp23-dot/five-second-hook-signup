@@ -140,6 +140,9 @@
       .hero { padding-top: 30px; }
       .hero-hours {
         margin: 6px auto 0;
+        padding: 22px 8px 18px;
+        border-top: 6px solid var(--gold);
+        border-bottom: 6px solid var(--gold);
         font-weight: 900;
         line-height: 0.88;
         letter-spacing: -0.03em;
@@ -155,6 +158,7 @@
         display: block;
         font-size: clamp(56px, 15vw, 108px);
         letter-spacing: 0.02em;
+        color: var(--ink);
       }
       .hero-live {
         margin: 18px auto 0 !important;
@@ -319,61 +323,118 @@
 
       /* ---------- Sound familiar ---------- */
       .familiar h3 {
-        margin: 0 0 4px;
-        font-size: clamp(42px, 10vw, 76px);
+        margin: 0 auto;
+        font-size: clamp(44px, 11vw, 84px);
         font-weight: 900;
         line-height: 1.02;
+        letter-spacing: -0.01em;
       }
-      .moment { margin: 0; padding: 60px 0 54px; }
-      .moment + .moment { border-top: 2px solid var(--line); }
-      .moment blockquote { margin: 0; }
-      .m-huge {
+      .familiar h3::after {
+        content: "";
         display: block;
-        font-weight: 900;
-        text-transform: uppercase;
-        line-height: 0.92;
-        letter-spacing: -0.02em;
-        overflow-wrap: break-word;
-        font-size: clamp(58px, 15.5vw, 168px);
+        width: 72px;
+        height: 7px;
+        margin: 16px auto 0;
+        background: var(--gold);
+        border-radius: 4px;
       }
-      .m-huge .num { color: var(--cobalt); }
-      .m-huge.money { font-size: clamp(38px, 14.5vw, 160px); color: var(--cobalt); white-space: nowrap; }
-      .m-huge.months { font-size: clamp(34px, 12.5vw, 144px); white-space: nowrap; }
-      .m-huge.long { font-size: clamp(42px, 11.5vw, 118px); }
-      .m-huge.waiting { font-size: clamp(34px, 11.5vw, 150px); white-space: nowrap; }
+      .moment {
+        margin: 26px auto 0;
+        max-width: 560px;
+        padding: 26px 20px 24px;
+      }
+      .moment.tint {
+        background: var(--field);
+        border-radius: 18px;
+      }
+      .moment.rule { border-top: 3px solid var(--gold); }
+      .moment blockquote { margin: 0; }
+      .q-line {
+        display: block;
+        font-size: clamp(25px, 6.4vw, 33px);
+        font-weight: 900;
+        line-height: 1.18;
+        color: var(--ink);
+        overflow-wrap: break-word;
+      }
+      .q-line .num { color: var(--cobalt); }
       .m-lead, .m-rest, .m-mid {
         display: block;
-        font-size: clamp(17px, 4.4vw, 21px);
+        font-size: clamp(16.5px, 4.2vw, 19px);
         font-weight: 700;
         line-height: 1.4;
         color: var(--muted);
       }
-      .m-lead { margin-bottom: 12px; }
-      .m-rest { margin-top: 16px; }
-      .m-mid { margin: 18px 0 10px; }
+      .m-lead { margin-bottom: 8px; }
+      .m-rest { margin-top: 10px; }
+      .m-mid { margin: 12px 0 6px; }
       .moment figcaption {
-        margin-top: 18px;
+        margin-top: 12px;
         font-size: 14px;
         font-weight: 700;
         color: var(--muted);
       }
-      .escalate span {
-        display: block;
-        font-weight: 900;
-        text-transform: uppercase;
-        line-height: 1.3;
-        overflow-wrap: break-word;
+
+      /* ---------- The waiting, as a phone chat ---------- */
+      .chat-card {
+        max-width: 330px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 2px solid var(--line);
+        border-radius: 24px;
+        padding: 16px 16px 12px;
+        text-align: left;
+        box-shadow: var(--shadow);
       }
-      .escalate .e1 { font-size: clamp(21px, 5.2vw, 32px); color: var(--muted); }
-      .escalate .e2 { font-size: clamp(24px, 6vw, 40px); margin-top: 14px; }
-      .escalate .e3 { font-size: clamp(28px, 7vw, 50px); margin-top: 14px; color: var(--cobalt); }
-      .m-kicker {
-        display: block;
-        margin-top: 22px;
-        font-size: clamp(30px, 7.5vw, 52px);
+      .chat-head {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--field);
+        margin-bottom: 14px;
+      }
+      .chat-avatar {
+        width: 34px;
+        height: 34px;
+        flex: none;
+        border-radius: 50%;
+        background: var(--cobalt);
+        color: #fff;
         font-weight: 900;
+        font-size: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .chat-name { font-weight: 800; font-size: 15.5px; }
+      .bubble {
+        display: table;
+        max-width: 85%;
+        background: var(--field);
+        border-radius: 18px 18px 18px 6px;
+        padding: 9px 14px;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.35;
+        color: var(--ink);
+      }
+      .chat-time {
+        margin: 13px 0;
+        text-align: center;
+        font-family: "Archivo Narrow", "Archivo", sans-serif;
+        font-size: 12.5px;
+        font-weight: 700;
+        letter-spacing: 0.18em;
         text-transform: uppercase;
-        line-height: 1.1;
+        color: var(--muted);
+      }
+      .chat-seen {
+        margin-top: 9px;
+        text-align: right;
+        font-size: 12.5px;
+        font-weight: 700;
+        color: var(--muted);
       }
 
       /* ---------- The one offer ---------- */
@@ -902,52 +963,56 @@
 <section aria-label="Sound familiar">
         <div class="familiar">
           <h3>Sound familiar?</h3>
-          <figure class="moment">
+          <figure class="moment tint">
             <blockquote>
               <span class="m-lead">&ldquo;Was supposed to be done in March.</span>
-              <span class="m-huge">It&rsquo;s June.&rdquo;</span>
+              <span class="q-line">It&rsquo;s June.&rdquo;</span>
             </blockquote>
             <figcaption>@siteforgestudiosllc</figcaption>
           </figure>
-          <figure class="moment">
+          <figure class="moment rule">
             <blockquote>
-              <span class="m-huge waiting">&ldquo;Still<br />waiting.&rdquo;</span>
+              <span class="q-line">&ldquo;Still waiting.&rdquo;</span>
               <span class="m-rest">Any update? A week. No reply.</span>
             </blockquote>
             <figcaption>@jessejamesfoods</figcaption>
           </figure>
-          <figure class="moment">
+          <figure class="moment tint">
             <blockquote>
               <span class="m-lead">&ldquo;POV: Your developer said &lsquo;next week&rsquo; for the</span>
-              <span class="m-huge">&ldquo;<span class="num">10th</span> time&rdquo;</span>
+              <span class="q-line"><span class="num">10th</span> time&rdquo;</span>
             </blockquote>
             <figcaption>@biela.dev</figcaption>
           </figure>
-          <figure class="moment">
+          <figure class="moment rule">
             <blockquote>
               <span class="m-lead">&ldquo;Sure! Next week.&rdquo; &hellip;</span>
-              <span class="m-huge long">&ldquo;That&rsquo;s a change request.</span>
-              <span class="m-rest">I&rsquo;ll send a quote.&rdquo;</span>
+              <span class="q-line">&ldquo;That&rsquo;s a change request.&rdquo;</span>
+              <span class="m-rest">I&rsquo;ll send a quote.</span>
             </blockquote>
             <figcaption>@devconex</figcaption>
           </figure>
           <figure class="moment">
-            <blockquote>
-              <span class="escalate">
-                <span class="e1">&ldquo;1 week later, any update?</span>
-                <span class="e2">2 weeks later, hello?</span>
-                <span class="e3">3 weeks later, ??&rdquo;</span>
-              </span>
-              <span class="m-kicker">&ldquo;Read. No reply.&rdquo;</span>
-            </blockquote>
-            <figcaption>@webzumai</figcaption>
+            <div class="chat-card">
+              <div class="chat-head">
+                <span class="chat-avatar" aria-hidden="true">W</span>
+                <span class="chat-name">@webzumai</span>
+              </div>
+              <div class="chat-time">1 week later</div>
+              <span class="bubble">Any update?</span>
+              <div class="chat-time">2 weeks later</div>
+              <span class="bubble">Hello?</span>
+              <div class="chat-time">3 weeks later</div>
+              <span class="bubble">??</span>
+              <div class="chat-seen">Seen</div>
+            </div>
           </figure>
-          <figure class="moment">
+          <figure class="moment rule">
             <blockquote>
               <span class="m-lead">In 2026, a client paid an agency</span>
-              <span class="m-huge money">$30,000</span>
+              <span class="q-line"><span class="num">$30,000</span></span>
               <span class="m-mid">and waited</span>
-              <span class="m-huge months"><span class="num">10</span><br />months</span>
+              <span class="q-line"><span class="num">10</span> months</span>
               <span class="m-rest">The site came back off brand.</span>
             </blockquote>
           </figure>
