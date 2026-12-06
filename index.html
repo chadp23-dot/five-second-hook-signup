@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
     <title>Five Second Hook Sign Up</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -11,32 +11,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Archivo Narrow:wght@600;700&display=swap" rel="stylesheet" />
     <style>
       :root {
+        color-scheme: light;
         --cobalt: #0b3cc7;
         --cobalt-deep: #072a8f;
         --cobalt-bright: #2f5cff;
         --ink: #0a1230;
-        --paper: #f2f5ff;
+        --paper: #ffffff;
+        --field: #f2f5ff;
         --card: #ffffff;
         --muted: #44507a;
         --line: #c9d4f5;
         --gold: #ffb400;
         --good: #0b3cc7;
         --shadow: 0 18px 40px rgba(7, 42, 143, 0.16);
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --cobalt: #2f5cff;
-          --cobalt-deep: #0a1c5e;
-          --cobalt-bright: #6d8dff;
-          --ink: #eef2ff;
-          --paper: #050b26;
-          --card: #0b163f;
-          --muted: #a7b3dd;
-          --line: #26377a;
-          --gold: #ffb400;
-          --good: #6d8dff;
-          --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
-        }
       }
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
@@ -105,9 +92,6 @@
         line-height: 1.35;
       }
       .price-bar strong { color: var(--gold); font-weight: 900; white-space: nowrap; }
-      @media (prefers-color-scheme: dark) {
-        .price-bar { background: #000; }
-      }
 
       /* ---------- Headline ---------- */
       .hero { padding: 52px 0 8px; }
@@ -283,9 +267,6 @@
         content: "✕  ";
         color: #c2402a;
         font-weight: 900;
-      }
-      @media (prefers-color-scheme: dark) {
-        .panel.usual ul li::before { color: #ff7a5c; }
       }
 
       /* ---------- See the work ---------- */
@@ -640,7 +621,7 @@
         padding: 14px 12px;
         border-radius: 12px;
         border: 2px solid var(--line);
-        background: var(--paper);
+        background: var(--field);
         color: var(--ink);
         min-height: 52px;
       }
@@ -661,7 +642,7 @@
         gap: 12px;
         width: 100%;
         max-width: 440px;
-        background: var(--paper);
+        background: var(--field);
         border: 2px solid var(--line);
         border-radius: 12px;
         padding: 13px 16px;
@@ -686,7 +667,7 @@
         border-radius: 16px;
         padding: 24px 16px;
         cursor: pointer;
-        background: var(--paper);
+        background: var(--field);
       }
       .drop .big { font-weight: 900; font-size: 19px; display: block; }
       .drop .small { font-weight: 600; color: var(--muted); font-size: 15px; display: block; margin-top: 5px; line-height: 1.4; }
@@ -1152,7 +1133,7 @@
         ['dragleave', 'drop'].forEach(function (ev) {
           drop.addEventListener(ev, function (e) {
             e.preventDefault();
-            drop.style.background = 'var(--paper)';
+            drop.style.background = 'var(--field)';
           });
         });
         drop.addEventListener('drop', function (e) {
