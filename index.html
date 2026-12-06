@@ -337,9 +337,10 @@
         font-size: clamp(58px, 15.5vw, 168px);
       }
       .m-huge .num { color: var(--cobalt); }
-      .m-huge.money { font-size: clamp(66px, 19vw, 208px); color: var(--cobalt); }
-      .m-huge.months { font-size: clamp(60px, 17vw, 188px); }
+      .m-huge.money { font-size: clamp(38px, 14.5vw, 160px); color: var(--cobalt); white-space: nowrap; }
+      .m-huge.months { font-size: clamp(34px, 12.5vw, 144px); white-space: nowrap; }
       .m-huge.long { font-size: clamp(42px, 11.5vw, 118px); }
+      .m-huge.waiting { font-size: clamp(34px, 11.5vw, 150px); white-space: nowrap; }
       .m-lead, .m-rest, .m-mid {
         display: block;
         font-size: clamp(17px, 4.4vw, 21px);
@@ -360,12 +361,12 @@
         display: block;
         font-weight: 900;
         text-transform: uppercase;
-        line-height: 1.05;
+        line-height: 1.3;
         overflow-wrap: break-word;
       }
-      .escalate .e1 { font-size: clamp(28px, 7.2vw, 54px); color: var(--muted); }
-      .escalate .e2 { font-size: clamp(40px, 10.5vw, 84px); margin-top: 12px; }
-      .escalate .e3 { font-size: clamp(56px, 15vw, 138px); margin-top: 12px; color: var(--cobalt); }
+      .escalate .e1 { font-size: clamp(21px, 5.2vw, 32px); color: var(--muted); }
+      .escalate .e2 { font-size: clamp(24px, 6vw, 40px); margin-top: 14px; }
+      .escalate .e3 { font-size: clamp(28px, 7vw, 50px); margin-top: 14px; color: var(--cobalt); }
       .m-kicker {
         display: block;
         margin-top: 22px;
@@ -910,7 +911,7 @@
           </figure>
           <figure class="moment">
             <blockquote>
-              <span class="m-huge">&ldquo;Still<br />waiting.&rdquo;</span>
+              <span class="m-huge waiting">&ldquo;Still<br />waiting.&rdquo;</span>
               <span class="m-rest">Any update? A week. No reply.</span>
             </blockquote>
             <figcaption>@jessejamesfoods</figcaption>
@@ -918,7 +919,7 @@
           <figure class="moment">
             <blockquote>
               <span class="m-lead">&ldquo;POV: Your developer said &lsquo;next week&rsquo; for the</span>
-              <span class="m-huge"><span class="num">10th</span> time&rdquo;</span>
+              <span class="m-huge">&ldquo;<span class="num">10th</span> time&rdquo;</span>
             </blockquote>
             <figcaption>@biela.dev</figcaption>
           </figure>
@@ -933,9 +934,9 @@
           <figure class="moment">
             <blockquote>
               <span class="escalate">
-                <span class="e1">&ldquo;1 week later &mdash; any update?</span>
-                <span class="e2">2 weeks later &mdash; hello?</span>
-                <span class="e3">3 weeks later &mdash; ??&rdquo;</span>
+                <span class="e1">&ldquo;1 week later, any update?</span>
+                <span class="e2">2 weeks later, hello?</span>
+                <span class="e3">3 weeks later, ??&rdquo;</span>
               </span>
               <span class="m-kicker">&ldquo;Read. No reply.&rdquo;</span>
             </blockquote>
@@ -946,7 +947,7 @@
               <span class="m-lead">In 2026, a client paid an agency</span>
               <span class="m-huge money">$30,000</span>
               <span class="m-mid">and waited</span>
-              <span class="m-huge months"><span class="num">10</span> months</span>
+              <span class="m-huge months"><span class="num">10</span><br />months</span>
               <span class="m-rest">The site came back off brand.</span>
             </blockquote>
           </figure>
@@ -973,7 +974,7 @@
             <li>Found on Google, listing set up right, reviews up front.</li>
             <li>Built to get calls, orders and bookings.</li>
             <li>Your logo placed and checked.</li>
-            <li>Logo rebrand included &mdash; that&rsquo;s $1,000 alone.</li>
+            <li>Logo rebrand included, that&rsquo;s $1,000 alone.</li>
             <li>Reports on a set schedule, see what is working.</li>
             <li>Maintenance &amp; updates handled all year.</li>
             <li>One 5 to 10 second commercial for your best product.</li>
